@@ -22,9 +22,9 @@ An end-to-end analysis of India's UPI payments using public NPCI statistics: dat
 ## Dashboard
 | Overview | App Market Share | Insights |
 |---|---|---|
-| ![Overview](overview.png) | ![App Market Share](app_market_share.png) | ![Insights](insights.png) |
+| ![Overview](dashboard/screenshots/overview.png) | ![App Market Share](dashboard/screenshots/app_market_share.png) | ![Insights](dashboard/screenshots/insights.png) |
 
-Full export: [`upi_dashboard.pdf`](upi_dashboard.pdf). Power BI file: `upi_dashboard.pbix`.
+Full export: [`dashboard/upi_dashboard.pdf`](dashboard/upi_dashboard.pdf). Power BI file: `dashboard/upi_dashboard.pbix`.
 ## Data
 | Dataset | Source | Coverage |
 |---|---|---|
