@@ -54,10 +54,9 @@ upi-market-analysis/
 ├── upi-analytics-data-raw/               # NPCI files as downloaded
 ├── powerbi_data/                         # CSV exports of the 4 model tables
 ├── upi.db                                # SQLite star schema
-├── upi_monthly.csv, upi_apps.csv         # cleaned data
+├── upi_monthly.csv, upi_monthly_enriched.csv, upi_apps.csv   # cleaned data
 ├── manual_months.csv                     # 8 months recovered from the NPCI website
-├── overview.png, app_market_share.png, insights.png   # dashboard screenshots
-└── upi_dashboard.pdf, upi_dashboard.pbix              # dashboard export and Power BI file
+└── dashboard/                            # screenshots, PDF export and Power BI file
 ```
 
 ## Run it yourself
