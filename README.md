@@ -66,8 +66,17 @@ jupyter notebook
 ```
 Open `01_clean_and_growth.ipynb` and run the cells from top to bottom.
 
+## Automation
+`pipeline.py` refreshes the whole project with one command:
+
+    python pipeline.py
+
+It loads the NPCI files, runs 11 data-quality checks (no missing months, no nulls, month-on-month moves within 30%, app totals within 3% of NPCI's headline, and more), and **stops without writing anything if a check fails**. If everything passes, it rebuilds the SQLite star schema and the CSVs used by Power BI, in about 1.4 seconds.
+
+NPCI's pages don't offer a direct download link, so new monthly files are added to `upi-analytics-data-raw/` by hand before running it.
+
 ## Roadmap
-- Python pipeline to refresh the data and run the quality checks with one command
+- Scheduled monthly run (GitHub Actions)
 
 ## Tools
 Python (pandas), SQL (SQLite), Power BI (DAX, star schema), Figma (dashboard design)
